@@ -31,10 +31,59 @@
 
 ## Tech stack
 <p align="center">
-  <img src="toolkit.svg" width="100%" alt="Tech stack: data analytics, data science and ML, AI and GenAI, databases and tools">
+  <img src="toolkit.svg" width="100%" alt="Tech stack">
 </p>
 
-## GitHub stats
+## Featured projects
+
+<details open>
+<summary><b>InsightNexus</b> · Data analytics platform</summary>
+<br>
+
+Data ingestion and analytics pipeline that takes uploaded files to quality scores and visual insights. Built with Next.js and FastAPI.
+
+[View repo](https://github.com/Animesxh7/REPO_INSIGHTNEXUS)
+
+![Last commit](https://img.shields.io/github/last-commit/Animesxh7/REPO_INSIGHTNEXUS?style=flat-square) ![Commits per month](https://img.shields.io/github/commit-activity/m/Animesxh7/REPO_INSIGHTNEXUS?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Animesxh7/REPO_INSIGHTNEXUS?style=flat-square)
+</details>
+
+<details>
+<summary><b>NeuroSphere</b> · DOMAIN</summary>
+<br>
+
+ONE_LINE_DESCRIPTION
+
+[View repo](https://github.com/Animesxh7/REPO_NEUROSPHERE)
+
+![Last commit](https://img.shields.io/github/last-commit/Animesxh7/REPO_NEUROSPHERE?style=flat-square) ![Commits per month](https://img.shields.io/github/commit-activity/m/Animesxh7/REPO_NEUROSPHERE?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Animesxh7/REPO_NEUROSPHERE?style=flat-square)
+</details>
+
+<details>
+<summary><b>Cognix</b> · DOMAIN</summary>
+<br>
+
+ONE_LINE_DESCRIPTION
+
+[View repo](https://github.com/Animesxh7/REPO_COGNIX)
+
+![Last commit](https://img.shields.io/github/last-commit/Animesxh7/REPO_COGNIX?style=flat-square) ![Commits per month](https://img.shields.io/github/commit-activity/m/Animesxh7/REPO_COGNIX?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Animesxh7/REPO_COGNIX?style=flat-square)
+</details>
+
+<details>
+<summary><b>MarketPulse</b> · DOMAIN</summary>
+<br>
+
+ONE_LINE_DESCRIPTION
+
+[View repo](https://github.com/Animesxh7/REPO_MARKETPULSE)
+
+![Last commit](https://img.shields.io/github/last-commit/Animesxh7/REPO_MARKETPULSE?style=flat-square) ![Commits per month](https://img.shields.io/github/commit-activity/m/Animesxh7/REPO_MARKETPULSE?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Animesxh7/REPO_MARKETPULSE?style=flat-square)
+</details>
+
+## GitHub activity
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Animesxh7&theme=tokyo-night&hide_border=true" width="100%" alt="Commit activity graph">
+</p>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Animesxh7&theme=tokyonight" width="100%" alt="Contribution overview">
 </p>
@@ -43,10 +92,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Animesxh7&theme=tokyonight" width="32%" alt="Languages by commit">
   <img src="https://streak-stats.demolab.com/?user=Animesxh7&theme=tokyonight" width="34%" alt="Streak">
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Animesxh7&theme=tokyo-night&hide_border=true" width="100%" alt="Activity graph">
-</p>
-
 <!-- LeetCode card: replace YOUR_LEETCODE_ID, then delete this comment's first and last lines
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_ID?theme=dark" alt="LeetCode stats">
