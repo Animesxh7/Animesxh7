@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner(1).svg" width="100%" alt="Animesh Jain: data analytics, data science and artificial intelligence">
+  <img src="banner (1).svg" width="100%" alt="Animesh Jain: data analytics, data science and artificial intelligence">
 </p>
 
 <p align="center">
