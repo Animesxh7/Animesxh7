@@ -22,12 +22,12 @@
 </p>
 
 ## Featured projects
-| Project | Area |
-|---|---|
-| [InsightNexus](https://github.com/InsightNexus01/InsightNexus) | Data analytics platform |
-| [MarketPulse](https://github.com/Animesxh7/MarketPulse) | Market analytics |
-| [NeuroSphere](https://github.com/Animesxh7/Neuro-Sphere) | Artificial intelligence |
-| [Cognix](https://github.com/Animesxh7/Cognix) | Artificial intelligence |
+| Project | Area | Description |
+|---|---|---|
+| [InsightNexus](https://github.com/InsightNexus01/InsightNexus) | Data analytics platform | Data ingestion and analytics pipeline that turns uploaded files into quality scores and visual insights, built with Next.js and FastAPI. |
+| [MarketPulse](https://github.com/Animesxh7/MarketPulse) | Market analytics | MARKETPULSE_DESCRIPTION |
+| [NeuroSphere](https://github.com/Animesxh7/Neuro-Sphere) | Artificial intelligence | NEUROSPHERE_DESCRIPTION |
+| [Cognix](https://github.com/Animesxh7/Cognix) | Artificial intelligence | COGNIX_DESCRIPTION |
 
 ## GitHub activity
 <p align="center">
