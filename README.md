@@ -16,69 +16,18 @@
 - Focused on data analytics, data science and AI
 - 900+ problems solved across LeetCode, Codeforces and CodeChef
 
-## Featured project
-**InsightNexus**: a data ingestion and analytics pipeline that takes uploaded files to quality scores and visual insights (Next.js, FastAPI).
-
-## More projects
-| Project | Area |
-|---|---|
-| [Sales analytics dashboard](https://github.com/Animesxh7/Sales_Ananlytics_Dashboard) | Data analytics |
-| [Olympics data analysis](https://github.com/Animesxh7/Olympics-Data-Analysis) | Exploratory analysis |
-| [Credit card fraud detection](https://github.com/Animesxh7/Credit-Card-Fraud-Detection) | Machine learning |
-| [SMS spam detector](https://github.com/Animesxh7/SMS_Spam_Detector) | Text classification |
-| [Car price predictor](https://github.com/Animesxh7/Car-Price-Predictor) | Price prediction |
-| [Laptop price predictor](https://github.com/Animesxh7/Laptop-Price-Predictor) | Price prediction |
-
 ## Tech stack
 <p align="center">
   <img src="toolkit.svg" width="100%" alt="Tech stack">
 </p>
 
 ## Featured projects
-
-<details open>
-<summary><b>InsightNexus</b> · Data analytics platform</summary>
-<br>
-
-Data ingestion and analytics pipeline that takes uploaded files to quality scores and visual insights. Built with Next.js and FastAPI.
-
-[View repo](https://github.com/Animesxh7/REPO_INSIGHTNEXUS)
-
-![Last commit](https://img.shields.io/github/last-commit/Animesxh7/REPO_INSIGHTNEXUS?style=flat-square) ![Commits per month](https://img.shields.io/github/commit-activity/m/Animesxh7/REPO_INSIGHTNEXUS?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Animesxh7/REPO_INSIGHTNEXUS?style=flat-square)
-</details>
-
-<details>
-<summary><b>NeuroSphere</b> · DOMAIN</summary>
-<br>
-
-ONE_LINE_DESCRIPTION
-
-[View repo](https://github.com/Animesxh7/REPO_NEUROSPHERE)
-
-![Last commit](https://img.shields.io/github/last-commit/Animesxh7/REPO_NEUROSPHERE?style=flat-square) ![Commits per month](https://img.shields.io/github/commit-activity/m/Animesxh7/REPO_NEUROSPHERE?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Animesxh7/REPO_NEUROSPHERE?style=flat-square)
-</details>
-
-<details>
-<summary><b>Cognix</b> · DOMAIN</summary>
-<br>
-
-ONE_LINE_DESCRIPTION
-
-[View repo](https://github.com/Animesxh7/REPO_COGNIX)
-
-![Last commit](https://img.shields.io/github/last-commit/Animesxh7/REPO_COGNIX?style=flat-square) ![Commits per month](https://img.shields.io/github/commit-activity/m/Animesxh7/REPO_COGNIX?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Animesxh7/REPO_COGNIX?style=flat-square)
-</details>
-
-<details>
-<summary><b>MarketPulse</b> · DOMAIN</summary>
-<br>
-
-ONE_LINE_DESCRIPTION
-
-[View repo](https://github.com/Animesxh7/REPO_MARKETPULSE)
-
-![Last commit](https://img.shields.io/github/last-commit/Animesxh7/REPO_MARKETPULSE?style=flat-square) ![Commits per month](https://img.shields.io/github/commit-activity/m/Animesxh7/REPO_MARKETPULSE?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Animesxh7/REPO_MARKETPULSE?style=flat-square)
-</details>
+| Project | Area |
+|---|---|
+| [InsightNexus](https://github.com/InsightNexus01/InsightNexus) | Data analytics platform |
+| [MarketPulse](https://github.com/Animesxh7/MarketPulse) | Market analytics |
+| [NeuroSphere](https://github.com/Animesxh7/Neuro-Sphere) | Artificial intelligence |
+| [Cognix](https://github.com/Animesxh7/Cognix) | Artificial intelligence |
 
 ## GitHub activity
 <p align="center">
