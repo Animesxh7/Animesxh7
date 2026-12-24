@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Data+Analytics+%7C+Data+Science+%7C+AI;Turning+messy+data+into+useful+Insights+and+answers;" alt="Data Analytics, Data Science and AI">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Data+Analytics+%7C+Data+Science+%7C+AI;Turning+messy+data+into+useful+answers;" alt="Data Analytics, Data Science and AI">
 </p>
 
 <p align="center">
