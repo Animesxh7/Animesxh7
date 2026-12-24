@@ -24,10 +24,10 @@
 ## Featured projects
 | Project | Area | Description |
 |---|---|---|
-| [InsightNexus](https://github.com/InsightNexus01/InsightNexus) | Data analytics platform | Data ingestion and analytics pipeline that turns uploaded files into quality scores and visual insights, built with Next.js and FastAPI. |
-| [MarketPulse](https://github.com/Animesxh7/MarketPulse) | Market analytics | MARKETPULSE_DESCRIPTION |
-| [NeuroSphere](https://github.com/Animesxh7/Neuro-Sphere) | Artificial intelligence | NEUROSPHERE_DESCRIPTION |
-| [Cognix](https://github.com/Animesxh7/Cognix) | Artificial intelligence | COGNIX_DESCRIPTION |
+| [InsightNexus](https://github.com/InsightNexus01/InsightNexus) | Data Intelligence & Analytics | End-to-end data intelligence platform focused on data ingestion, quality assessment, analytics, visualization, and business decision support. |
+| [MarketPulse](https://github.com/Animesxh7/MarketPulse) | Business & Market Analytics | Business and market intelligence through data-driven analysis, performance measurement, trend identification, and strategic insights across multiple domains. |
+| [NeuroSphere](https://github.com/Animesxh7/Neuro-Sphere) | Supply Chain AI & Predictive Intelligence | AI-driven supply chain risk intelligence covering predictive analytics, delivery risk, operational disruptions, and multi-source intelligence. |
+| [Cognix](https://github.com/Animesxh7/Cognix) | Generative AI & Agentic Systems | Enterprise AI intelligence focused on knowledge retrieval, RAG, autonomous agents, workflow orchestration, and context-aware decision support. |
 
 ## GitHub activity
 <p align="center">
