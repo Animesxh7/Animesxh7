@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=200&section=header&text=Animesh%20Jain&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Animesh Jain">
+  <img src="banner(1).svg" width="100%" alt="Animesh Jain: data analytics, data science and artificial intelligence">
 </p>
 
 <p align="center">
