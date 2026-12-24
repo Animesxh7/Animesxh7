@@ -33,6 +33,7 @@
 <p align="center">
   <img src="toolkit.svg" width="100%" alt="Tech stack: data analytics, data science and ML, AI and GenAI, databases and tools">
 </p>
+
 ## GitHub stats
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Animesxh7&theme=tokyonight" width="100%" alt="Contribution overview">
