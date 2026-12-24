@@ -30,17 +30,11 @@
 | [Cognix](https://github.com/Animesxh7/Cognix) | Generative AI & Agentic Systems | Enterprise AI intelligence focused on knowledge retrieval, RAG, autonomous agents, workflow orchestration, and context-aware decision support. |
 
 ## GitHub activity
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Animesxh7&theme=tokyo-night&hide_border=true" width="100%" alt="Commit activity graph">
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Animesxh7&theme=tokyonight" width="100%" alt="Contribution overview">
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Animesxh7&theme=tokyonight" width="32%" alt="Stats">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Animesxh7&theme=tokyonight" width="32%" alt="Languages by commit">
-  <img src="https://streak-stats.demolab.com/?user=Animesxh7&theme=tokyonight" width="34%" alt="Streak">
-</p>
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Animesxh7&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=bc8cff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Animesxh7\&bg_color=0d1117\&color=c9d1d9\&line=58a6ff\&point=bc8cff\&area=true\&hide_border=true)" width="100%" alt="GitHub contribution activity" /> \</p>
+
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Animesxh7&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=bc8cff&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Animesxh7\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=58a6ff\&text_color=c9d1d9\&icon_color=bc8cff\&include_all_commits=true)" alt="GitHub statistics" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Animesxh7&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=Animesxh7\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=58a6ff\&text_color=c9d1d9)" alt="Top programming languages" /> \</p>
+
 <!-- LeetCode card: replace YOUR_LEETCODE_ID, then delete this comment's first and last lines
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_ID?theme=dark" alt="LeetCode stats">
