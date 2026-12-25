@@ -36,10 +36,6 @@
   <img src="https://ghstats.dev/api/card?username=Animesxh_7&theme=light&custom_title=Github+Stats&size=compact" alt="GitHub Stats Card" />
 </p>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Animesxh7&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=bc8cff&include_all_commits=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Animesxh7&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top programming languages" />
-</p>
 
 <!-- LeetCode card: replace YOUR_LEETCODE_ID, then delete this comment's first and last lines
 <p align="center">
