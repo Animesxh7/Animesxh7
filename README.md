@@ -31,9 +31,8 @@
 
 
 ## GitHub activity
-
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=Animesxh_7&theme=light&custom_title=Github+Stats&size=compact" alt="GitHub Stats Card" />
+  <img src="https://ghstats.dev/api/card?username=Animesxh_7&theme=ocean&custom_title=Github+Stats&size=compact" alt="GitHub Stats Card" />
 </p>
 
 
