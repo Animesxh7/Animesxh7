@@ -33,7 +33,7 @@
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
-##GitHub Analytics
+## GitHub Analytics
 <p align="center">
   <img
     src="./metrics.svg"
