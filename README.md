@@ -30,10 +30,43 @@
 | [Cognix](https://github.com/Animesxh7/Cognix) | Generative AI & Agentic Systems | Enterprise AI intelligence focused on knowledge retrieval, RAG, autonomous agents, workflow orchestration, and context-aware decision support. |
 
 
-## GitHub activity
+
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+<h2 align="center">GitHub Analytics</h2>
+
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=Animesxh_7&theme=ocean&custom_title=Github+Stats&size=compact" alt="GitHub Stats Card" />
+  <img
+    src="./metrics.svg"
+    width="100%"
+    alt="GitHub overview and statistics"
+  />
 </p>
+
+<p align="center">
+  <img
+    src="./metrics.calendar.svg"
+    width="100%"
+    alt="Full year GitHub contribution calendar"
+  />
+</p>
+
+<h3 align="center">Languages & Coding Activity</h3>
+
+<p align="center">
+  <img
+    src="./metrics.languages.svg"
+    width="49%"
+    alt="Programming language distribution"
+  />
+  <img
+    src="./metrics.habits.svg"
+    width="49%"
+    alt="Coding habits and activity insights"
+  />
+</p>
+
+<!-- ===================================================== -->
 
 
 <!-- LeetCode card: replace YOUR_LEETCODE_ID, then delete this comment's first and last lines
